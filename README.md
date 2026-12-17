@@ -1,6 +1,6 @@
 # dsa-cpp 🧩
 
-Daily Data Structures & Algorithms practice in C++ by [Tejas Goyal](https://github.com/tejasgoyal-ctrl) — B.Tech CSE @ JIIT, learning in public.
+Daily Data Structures & Algorithms practice in C++ by [Tejas Goyal](https://github.com/tejasgoyal-ctrl) — B.Tech Mathematics & Computing @ JIIT, learning in public.
 
 **🎯 Goal: 300 problems** on the road to a Summer 2027 software internship.
 
